@@ -13,7 +13,7 @@
     src: url('fonts/ostrich-regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
-    font-color: white;
+    color: white;
     }
 
   @font-face {
@@ -21,13 +21,13 @@
     src: url('fonts/Prida36.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
-    font-color: white;
+    color: white;
     }
 
 
   body {
     font-family: Georgia, Serif;
-    font-color: white;
+    color: white;
     background-color: black;
     }
 
