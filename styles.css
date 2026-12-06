@@ -1,7 +1,6 @@
 * styles.css */
 
 /* Basic reset and font */
-
   * {
     margin: 0;
     padding: 0;
@@ -24,19 +23,11 @@
     color: white;
     }
 
-
   body {
     font-family: Georgia, Serif;
     color: white;
     background-color: black;
     }
-
-body {
-/*  line-height: 1.5;
-  color: #333;
-  background-color: #fff;
-*/	}
-
 
 
 /* Overlay styles for initial loading image */
