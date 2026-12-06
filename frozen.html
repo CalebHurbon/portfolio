@@ -31,6 +31,24 @@
 </head>
 <body>
 
+<script>
+  function showSlide(index) {
+    images.forEach((img, i) => {
+      img.classList.toggle('active', i === index);
+      dots[i].classList.toggle('active', i === index);
+    });
+  }
+  function nextSlide() {
+    const newIndex = (currentIndex + 1) % images.length;
+    showSlide(newIndex);
+  }
+  function prevSlide() {
+    const newIndex = (currentIndex - 1 + images.length) % images.length;
+    showSlide(newIndex);
+  }
+
+</script>
+	
 <div class="slideshow" id="slideshow">
   <!-- Arrows -->
   <div class="arrow left" id="prev">&#10094;</div>
