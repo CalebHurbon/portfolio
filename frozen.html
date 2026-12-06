@@ -37,6 +37,7 @@
       img.classList.toggle('active', i === index);
       dots[i].classList.toggle('active', i === index);
     });
+	  currentIndex = index;
   }
   function nextSlide() {
     const newIndex = (currentIndex + 1) % images.length;
