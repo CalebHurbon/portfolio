@@ -30,29 +30,6 @@
     }
 
 
-/* Overlay styles for initial loading image */
-  #loader {
-    position: fixed;
-    top: 0;
-    left: 0;
-    Max-width: 100%;
-    height: auto;  
-    background: url('media/images/buisnesscard.webp') no-repeat center center;
-    background-size: cover;
-    z-index: 9999;
-    opacity: 1;
-    transition: opacity 1s ease;
-    }
-
-
-
-/* Fade out class for loader */
-  #loader.fade-out {
-    opacity: 0;
-    pointer-events: none;
-    }
-
-
 /* Header styling */
   header {
     padding: 30px 20px;
@@ -121,10 +98,9 @@
 
 
 
-
 /* Portfolio grid */
 
-  #portfolio {
+#portfolio {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
@@ -132,25 +108,12 @@
     margin: 0 auto; /* centers the grid container */
     }
 
-
-
-
-/*#portfolio {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
-    }
-*/
   .project {
     border: 1px solid #ddd;
     border-radius: 4px;
     overflow: hidden;
     
     }
-
-
-
-
 
   .currentproject {
     border: 1px solid #ddd;
@@ -166,7 +129,6 @@
     display: block;
     object-fit: scale-down;
     }
-
 
 
   .project img {
@@ -189,12 +151,6 @@
     font-size: 0.9em;
     margin: 0;
     }
-
-
-
-
-
-
 
 
 
@@ -316,11 +272,6 @@
   background-color: black;
   overflow: hidden;
 }
-
-
-  
-</style>
-
 
 
 
