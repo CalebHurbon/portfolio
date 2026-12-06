@@ -65,7 +65,7 @@
     font-weight: 200;
     font-size: 3em;
     margin-bottom: 6px;
-    font-color: white;
+    color: white;
     }
 
   nav a {
@@ -73,7 +73,7 @@
     color: #555;
     text-decoration: none;
     font-size: 0.9em;
-    font-color: white;
+    color: white;
 
   }
 
@@ -96,7 +96,7 @@
     font-size: 2em;
     margin-bottom: 20px;
     text-align: center;
-    font-color: white;
+    color: white;
 
     }
 
@@ -106,7 +106,7 @@
     font-size: 2em;
     margin-bottom: 20px;
     text-align: center;
-    font-color: white;
+    color: white;
     }
 
   h4 {
@@ -115,7 +115,7 @@
     font-size: 2em;
     margin-bottom: 10px;
     text-align: center;
-    font-color: white;
+    color: white;
     }
 
 
