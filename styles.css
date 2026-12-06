@@ -147,7 +147,7 @@ body {
     border: 1px solid #ddd;
     border-radius: 4px;
     overflow: hidden;
-    background: #000;
+    
     }
 
 
@@ -189,7 +189,6 @@ body {
 
   .project-details p {
     font-size: 0.9em;
-    color: #555;
     margin: 0;
     }
 
