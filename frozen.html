@@ -7,42 +7,76 @@
   <!-- Link to external CSS -->
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="media/images/icon.ico" type="image/x-icon">
+  <!-- Link to external js "broken" -->
   <script src="scripts.js"></script>
-</head>
-<body>
 
-<header>
-  <h1>Lighting Design</h1>
-  <br>
-  <nav>
-    <a href="index.html">Home</a>
-  </nav>
-</header>
+  <header>
+    <h1>Lighting Design</h1>
+    <br>
+    <nav><a href="index.html">Home</a></nav>
+  </header>
 
 <h2>Frozen Jr</h2>
   <section id="showinfo">
 
-
 </head>
 <body>
 
-	
 <script>
+  const images = document.querySelectorAll('#slideshow img');
+  const dotsContainer = document.getElementById('dots');
+  const prevArrow = document.getElementById('prev');
+  const nextArrow = document.getElementById('next');
+
+  let currentIndex = 0;
+
+  // Create dots
+  images.forEach((_, index) => {
+    const dot = document.createElement('span');
+    dot.className = 'dot';
+    if (index === 0) dot.classList.add('active');
+    dot.addEventListener('click', () => {
+      showSlide(index);
+    });
+    dotsContainer.appendChild(dot);
+  });
+  const dots = document.querySelectorAll('.dot');
+
   function showSlide(index) {
     images.forEach((img, i) => {
       img.classList.toggle('active', i === index);
       dots[i].classList.toggle('active', i === index);
     });
-	  currentIndex = index;
+    currentIndex = index;
   }
+
   function nextSlide() {
     const newIndex = (currentIndex + 1) % images.length;
     showSlide(newIndex);
   }
+
   function prevSlide() {
     const newIndex = (currentIndex - 1 + images.length) % images.length;
     showSlide(newIndex);
   }
+
+  // Keyboard arrow keys
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') {
+      nextSlide();
+    } else if (e.key === 'ArrowLeft') {
+      prevSlide();
+    }
+  });
+
+  // Arrow click controls
+  prevArrow.addEventListener('click', prevSlide);
+  nextArrow.addEventListener('click', nextSlide);
+
+  // Auto slide every 12 seconds
+  setInterval(nextSlide, 12000);
+
+});
 
 </script>
 
@@ -69,15 +103,13 @@
 
 <section id="about">
   <h2>About this Show</h2>
-  <p style="text-align:center; max-width:600px; margin:auto;">
+<p style="text-align:center; max-width:600px; margin:auto;">
     This show was a challenge because it was a new space for us. The venue was also very old and under-equiped for our needs and cast size.
 	<br><br>However, with these limitations came new growth. I had the chance to practice classic theatrical lighting techniques; using gobos and DIY light trees to add deapth and contrast for this production.
 	Due to short staffing, it was nessisary to automate all lighting cues; syncronising them with the audio and the projections. To pull this off, we had to run our own cable from backstage so that the Mac could connect to the over-stage projector, the audio snake, and the light board in the booth.
     <br><br>Aside from the incredible student tech crew, stage manager and followspot operators, I am most proud of my automation that I used to syncronize the show. I learned alot about Qlab this year.
-
 <p>&nbsp;</p>
-
-  <p style="text-align:Left; max-width:600px; margin:auto;">
+<p style="text-align:Left; max-width:600px; margin:auto;">
 	<b>Location:</b> The AVO Theatre, Vista
     <br><b>Number of cues:</b> 
     <br><b>Follow Spot Model:</b> Lycian Midget
@@ -86,11 +118,9 @@
 	<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ETC Par (x 24)
 	<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PARnel (x 30)
 	<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Generic LED pars (x 10)
-  <br>
+    <br>
   </p>
 </section>
-
-
 
 <section id="contact">
   <h2>Contact</h2>
@@ -100,11 +130,6 @@
   </p>
 </section>
 
-<footer>
-  © 2025 Caleb Hurbon
-</footer>
-
-<!-- Link to external JavaScript -->
-<script src="scripts.js"></script>
+<footer>© 2026 Caleb Hurbon</footer>
 </body>
 </html>
