@@ -12,8 +12,6 @@ window.addEventListener('load', function() {
     // Effect already shown before, hide loader immediately
     loader.style.display = 'none';
   }
-});
-
 
   const images = document.querySelectorAll('#slideshow img');
   const dotsContainer = document.getElementById('dots');
