@@ -271,8 +271,13 @@
   overflow: hidden;
 }
 
-
-
+/* hero image*/
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
 
 
 /* Footer styling */
