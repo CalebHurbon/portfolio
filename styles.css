@@ -62,10 +62,16 @@
 
 /* Sections styling */
   section {
+    max-width: 100%;
+    margin: 0 auto;
+    }
+/* Sections styling
+  section {
     padding: 40px 20px;
     max-width: 90%;
     margin: 0 auto;
     }
+ */
 
   h2 {
     font-family: 'ostrich-regular', sans-serif;
