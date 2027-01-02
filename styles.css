@@ -146,10 +146,15 @@
     }
 
   .project {
+    border: 0px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    }
+
+.project-old {
     border: 1px solid #ddd;
     border-radius: 4px;
     overflow: hidden;
-    
     }
 
   .currentproject {
